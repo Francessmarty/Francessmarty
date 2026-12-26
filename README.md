@@ -12,7 +12,7 @@ My background in digital marketing, customer acquisition and commercial operatio
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Frances%20Builds-228B22?style=for-the-badge)](https://francesbuilds.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/francesojiezele)
-[![CV](https://img.shields.io/badge/View-CV-6D28D9?style=for-the-badge)](https://drive.google.com/file/d/1JxZcV4yYIbcLcnklf-dIG4lpQdD4_S8F/view?usp=drivesdk)
+[![CV](https://img.shields.io/badge/View-CV-6D28D9?style=for-the-badge)](https://drive.google.com/file/d/1_PB5z0fiC53Nz47dx8Bim8oO87gfERAF/view?usp=drivesdk)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hi@francesbuilds.com)
 
 ---
