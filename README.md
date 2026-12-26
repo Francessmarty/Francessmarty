@@ -17,7 +17,7 @@ My background in digital marketing, customer acquisition and commercial operatio
 
 ---
 
-## 🚀 Flagship Project — RevenueFlow
+## 🚀 Flagship Project RevenueFlow
 
 ### Automated SQL-Powered GTM & Revenue Intelligence System
 
